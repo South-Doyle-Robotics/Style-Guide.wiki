@@ -27,5 +27,5 @@ The primary goals of this guide are **consistency**, **readability**, and **main
 | **Naming Conventions** | Variables, Fields, Methods, and the `k` Prefix | [[Naming-Conventions](https://github.com/South-Doyle-Robotics/Style-Guide/wiki/Naming-Conventions)] |
 | **File Structure & Imports** | Licensing, Import Grouping, and Wildcards | [[File-Structure-Imports]](https://github.com/South-Doyle-Robotics/Style-Guide/wiki/File-Structure-&-Imports) |
 | **Formatting & Readability** | Braces, Whitespace, and Vertical Alignment | [[Formatting-Readability]](https://github.com/South-Doyle-Robotics/Style-Guide/wiki/Formatting-&-Readability) |
-| **FRC & Architectural Practices** | Subsystem/State interaction, `periodic()` rules, and `var` usage | [FRC-Architectural-Practices] |
-| **Constants Structure** | Mandatory Nested Classes and Field Modifiers | [Constants-Structure] |
+| **FRC & Architectural Practices** | Subsystem/State interaction, `periodic()` rules, and `var` usage | [[FRC-Architectural-Practices]](https://github.com/South-Doyle-Robotics/Style-Guide/wiki/FRC-Architectural-Practices) |
+| **Constants Structure** | Mandatory Nested Classes and Field Modifiers | [[Constants-Structure]](https://github.com/South-Doyle-Robotics/Style-Guide/wiki/Constants-&-Structure) |
