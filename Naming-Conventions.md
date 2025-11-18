@@ -47,3 +47,39 @@ Do **not** use the `k` prefix for hardware IDs or simple physical constants:
 | :--- | :--- |
 | **CAN/DIO/PWM IDs** | `frontCANID`, `servoPort` |
 | **Physical Constants** | `GEAR_RATIO`, `triggerDistance` |
+
+Exception: Empty Blocks
+An empty block can have braces on the same line. This is the standard for empty default interface methods (as used in State.java).
+
+Java
+
+public default void enter() {}
+2.2 Whitespace and Indentation
+Indentation: Use the four-space indent. The tab character is forbidden.
+
+Line Length: Maximum line length is 100 characters.
+
+Vertical Whitespace
+Single blank lines should separate:
+
+All members of a class (fields, constructors, methods).
+
+Logical sections within a method or constructor. For example, separate configuration steps in a Subsystem constructor.
+
+2.3 Vertical Alignment is Forbidden
+Do not use spaces to align variable names, assignment operators, or other elements across multiple lines.
+
+Bad (Vertical Alignment):
+
+Java
+
+private int    id     = 22;
+private double speed  = 0.6;
+private String status = "OK";
+Good (No Alignment):
+
+Java
+
+private int id = 22;
+private double speed = 0.6;
+private String status = "OK";
