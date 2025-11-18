@@ -74,7 +74,7 @@ private int    id     = 22;
 private double speed  = 0.6;
 private String status = "OK";
 
-#### Good (Vertical Alignment):
+#### Good(Vertical Alignment):
 ```java
 private int id = 22;
 private double speed = 0.6;
