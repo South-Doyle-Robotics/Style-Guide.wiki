@@ -1,6 +1,6 @@
-# 🍧 Naming Conventions
+# 📚 Style Guide Reference: Naming & Formatting
 
-This page details the mandatory casing and prefixes for all identifiers to maintain clarity.
+This page details the mandatory casing, prefixes, whitespace, and alignment rules for all Java code.
 
 ### 3.1 General Naming Table
 
@@ -48,38 +48,34 @@ Do **not** use the `k` prefix for hardware IDs or simple physical constants:
 | **CAN/DIO/PWM IDs** | `frontCANID`, `servoPort` |
 | **Physical Constants** | `GEAR_RATIO`, `triggerDistance` |
 
-Exception: Empty Blocks
-An empty block can have braces on the same line. This is the standard for empty default interface methods (as used in State.java).
+---
 
-Java
+### 2.2 Whitespace and Indentation
 
-public default void enter() {}
-2.2 Whitespace and Indentation
-Indentation: Use the four-space indent. The tab character is forbidden.
+* **Indentation:** Use the **four-space indent**. The tab character is **forbidden**.
+* **Line Length:** Maximum line length is **100 characters**.
 
-Line Length: Maximum line length is 100 characters.
+#### Vertical Whitespace
 
-Vertical Whitespace
 Single blank lines should separate:
 
-All members of a class (fields, constructors, methods).
+* All members of a class (fields, constructors, methods).
+* **Logical sections** within a method or constructor (e.g., separating configuration steps).
 
-Logical sections within a method or constructor. For example, separate configuration steps in a Subsystem constructor.
+---
 
-2.3 Vertical Alignment is Forbidden
-Do not use spaces to align variable names, assignment operators, or other elements across multiple lines.
+### 2.3 Vertical Alignment is Forbidden
 
-Bad (Vertical Alignment):
+Do **not** use spaces to align variable names, assignment operators, or other elements across multiple lines.
 
-Java
-
+#### Bad (Vertical Alignment):
+```java
 private int    id     = 22;
 private double speed  = 0.6;
 private String status = "OK";
-Good (No Alignment):
 
-Java
-
+#### Good (Vertical Alignment):
+```java
 private int id = 22;
 private double speed = 0.6;
 private String status = "OK";
